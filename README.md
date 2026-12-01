@@ -50,3 +50,7 @@ When the status is shorter than the full name, use 2 columns of whitespaces betw
 There are three blank lines in height between the personal name and the personal status.
 
 Use 6 spaces between the words in the Medium font is 6 symbols in the Medium font (including indents). In the Roman font, your program should insert 10 spaces between the words.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
